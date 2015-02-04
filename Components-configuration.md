@@ -4,7 +4,7 @@ An example configuration is given in the `components.rb` file.
 
 ## Enabling a component in the admin navigation
 
-First, you need to create your component, see [Creating components](https://github.com/para-cms/para/wiki/Creating-components) for more informations.
+First, you need to create your component, _see [Creating components](https://github.com/para-cms/para/wiki/Creating-components) for more informations_.
 
 Say you created a CRUD component for managing a `Page` resource.  
 You'll want it to be in some "Main menu" section, and call it "Pages".  
