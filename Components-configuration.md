@@ -31,8 +31,8 @@ When you have multiple components, each time the parser is re-run (at the start 
 
 ```ruby
 section :main_menu do
-  component :configuration, :singleton_resource, model_type: 'Configuration' # position is set to 0
-  component :pages, :crud, model_type: 'Page' # position is set to 1
+  component :configuration, :singleton_resource, model_type: 'Configuration'
+  component :pages, :crud, model_type: 'Page'
 end
 ```
 
@@ -42,8 +42,35 @@ Would display in the menu :
     * Configuration
     * Pages
 
-## Translating component names
+## Translating section and component names
 
+By default, the displayed name for the sections and components are their `:identifier` with `#humanize` called on them. This can be enough as a defaut, but you may want to clean the names, especially when translating your app.
+
+This can be done by translating the following keys :
+
+* Section names : `components.section.<identifier>`
+* Component names : `components.component.<identifier>`  
+
+Which, for the previous example would look like the following in a `config/locales/fr.yml`
+
+```yaml
+fr:
+  components:
+    section:
+      main_menu: "Menu principal"
+    component:
+      configuration: "Configuration de l'application"
+      pages: "Pages de contenu"
+```
+
+**Note**: The `:name` field takes precendence over the translation system. This means that if at any time, the `:name` field of a section or a component is set and saved, then the translations won't work anymore and the saved `:name` will be used.
 
 ## Deleting old components
 
+If you delete a component from the `config/components.rb` file, the component won't be removed from the database. This is meant to avoid errors where you may alter your database by introducing an unwanted change to your config file.
+
+If you need to completly remove a component from the database, you can use the dedicated rake task :
+
+```bash
+rake para:components:clean
+```
