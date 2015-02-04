@@ -74,3 +74,8 @@ If you need to completly remove a component from the database, you can use the d
 ```bash
 rake para:components:clean
 ```
+
+## You may also read 
+
+* [Creating Components](https://github.com/para-cms/para/wiki/Creating-components)
+* [Accessing components](https://github.com/para-cms/para/wiki/Accessing-components-in-the-frontend)
