@@ -25,3 +25,8 @@ class SomeController < ApplicationController
   end
 end
 ```
+
+## You may also read 
+
+* [Creating Components](https://github.com/para-cms/para/wiki/Creating-components)
+* [Components configuration](https://github.com/para-cms/para/wiki/Components-configuration)
