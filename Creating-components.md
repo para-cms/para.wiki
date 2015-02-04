@@ -42,3 +42,8 @@ And in case you want to change the way the form works, this generator can be hel
 ```bash
 rails g para:form ResourceName
 ```
+
+## You may also read 
+
+* [Components configuration](https://github.com/para-cms/para/wiki/Components-configuration)
+* [Accessing components](https://github.com/para-cms/para/wiki/Accessing-components-in-the-frontend)
