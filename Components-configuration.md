@@ -31,9 +31,16 @@ When you have multiple components, each time the parser is re-run (at the start 
 
 ```ruby
 section :main_menu do
-  
+  component :configuration, :singleton_resource, model_type: 'Configuration' # position is set to 0
+  component :pages, :crud, model_type: 'Page' # position is set to 1
 end
 ```
+
+Would display in the menu :
+
+* Main menu
+    * Configuration
+    * Pages
 
 ## Translating component names
 
