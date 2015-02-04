@@ -5,15 +5,11 @@
 
 ## Components
 
-Components are the base of Para's architecture, read the following docs to know how to use them.
-
 * [Creating components](https://github.com/para-cms/para/wiki/Creating-components)
 * [Components configuration](https://github.com/para-cms/para/wiki/Components-configuration)
 * [Accessing components](https://github.com/para-cms/para/wiki/Accessing-components-in-the-frontend)
 
 ## Customization
-
-You'll often need to customize your tables and forms behavior, here are some docs to know how to do it :
 
 * [Customizing tables](https://github.com/para-cms/para/wiki/Customizing-tables)
 * [Customizing forms](https://github.com/para-cms/para/wiki/Customizing-Forms)
