@@ -18,4 +18,5 @@
 ## Misc features
 
 * [Ordering models](https://github.com/para-cms/para/wiki/Ordering-models)
+* [Adding exports](https://github.com/para-cms/para/wiki/Exporting-data-from-your-models)
 * [Admin customization](https://github.com/para-cms/para/wiki/Admin-customization)
