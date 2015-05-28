@@ -3,3 +3,30 @@ You can generate the table partials to edit shown fields or the whole table view
 ```bash
 rails g para:table <your_model_name>
 ```
+
+## Sorting columns
+
+All the fields of the table that are columns in the model's table, i.e. which are attributes and not just dynamic methods, are automatically sortable in the table.
+
+> *Note* : Para uses [Ransack](https://github.com/activerecord-hackery/ransack) under the hood with the `sort_link` view helper.
+
+You may want to customize that behavior in 2 ways :
+
+### 1. Make a column not sortable
+
+```= table.header_for(:name, sort: false)
+```
+
+### 2. Force the sorting on a specific column
+
+Let's say we have a model `Event` which belongs to `Place`, and `Place` has a column `name`.
+
+In our events table, we may want to see the the place name, and allow users to order the events depending on its place.
+
+This can be achived easily with the following `:sort` option configuration :
+
+```
+= table.header_for(:place, sort: :place_name)
+```
+
+> *Note* : all what you pass to the `:sort` option in the `header_for` method is passed to the `sort_link` helper, if you want to pass multiple arguments to the Ransack's `sort_link` helper, just pass the `:sort` option an array with the different arguments.
