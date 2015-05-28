@@ -14,7 +14,8 @@ You may want to customize that behavior in 2 ways :
 
 ### 1. Make a column not sortable
 
-```= table.header_for(:name, sort: false)
+```ruby
+= table.header_for(:name, sort: false)
 ```
 
 ### 2. Force the sorting on a specific column
@@ -25,7 +26,7 @@ In our events table, we may want to see the the place name, and allow users to o
 
 This can be achived easily with the following `:sort` option configuration :
 
-```
+```ruby
 = table.header_for(:place, sort: :place_name)
 ```
 
