@@ -13,5 +13,6 @@ class MyTreeModel < ActiveRecord::Base
     # return an integer
   end
 end
+```
 
 You can use [closure_tree](https://github.com/mceachen/closure_tree) to make your model behave like a tree
