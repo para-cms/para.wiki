@@ -12,5 +12,5 @@ Para uses Turbolinks, so you'd want to bind to `page:change` event instead of do
 
 ``` coffeescript
 $(document).on 'page:change', ->
-  alert('go for JS')`
+  alert('go for JS')
 ```
