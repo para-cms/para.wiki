@@ -14,6 +14,7 @@
 * [Customizing tables](https://github.com/para-cms/para/wiki/Customizing-tables)
 * [Customizing forms](https://github.com/para-cms/para/wiki/Customizing-Forms)
 * [Nested forms](https://github.com/para-cms/para/wiki/Nested-forms)
+* [Adding Javascript](https://github.com/para-cms/para/wiki/Adding-JS)
 
 ## Misc features
 
