@@ -20,5 +20,6 @@
 
 * [Ordering models](https://github.com/para-cms/para/wiki/Ordering-models)
 * [Use models with `acts_as_tree`](https://github.com/para-cms/para/wiki/Use-models-with-%60acts_as_tree%60)
+* [Global app settings](https://github.com/para-cms/para/wiki/Global-app-settings)
 * [Adding exports](https://github.com/para-cms/para/wiki/Exporting-data-from-your-models)
 * [Admin customization](https://github.com/para-cms/para/wiki/Admin-customization)
