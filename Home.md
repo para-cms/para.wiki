@@ -23,8 +23,12 @@ You'll often need to customize your tables and forms behavior, here are some doc
 * [Customizing tables](https://github.com/para-cms/para/wiki/Customizing-tables)
 * [Customizing forms](https://github.com/para-cms/para/wiki/Customizing-Forms)
 * [Nested forms](https://github.com/para-cms/para/wiki/Nested-forms)
+* [Adding custom Javascript](https://github.com/para-cms/para/wiki/Adding-JS)
 
 ## Misc features
 
 * [Ordering models](https://github.com/para-cms/para/wiki/Ordering-models)
+* [Use models with `acts_as_tree`](https://github.com/para-cms/para/wiki/Use-models-with-%60acts_as_tree%60)
+* [Global app settings](https://github.com/para-cms/para/wiki/Global-app-settings)
+* [Adding exports](https://github.com/para-cms/para/wiki/Exporting-data-from-your-models)
 * [Admin customization](https://github.com/para-cms/para/wiki/Admin-customization)
