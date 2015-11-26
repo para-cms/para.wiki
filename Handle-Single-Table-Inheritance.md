@@ -2,6 +2,7 @@
 
 Let say you have these classes
 
+```ruby
     class Product < ActiveRecord::Base
     end
 
@@ -12,10 +13,13 @@ Let say you have these classes
     class MultiVariantProduct < Product
       has_many :variants
     end
+```
 
 And you want them to appear in the same list. You can simply add this configuration to `components.rb`
 
+```ruby
     component :products, :crud, model_type: 'Product', subclasses: ['SingleVariantProduct', 'MultiVariantProduct']
+```
 
 You will get a dropdown button containing the two subclasses passed to `subclasses` option.
 
@@ -25,10 +29,13 @@ By default, Para will try to find partials using subclasses name.
 
 For now, if you want to share the same partial you could generate form partials for each class and replace the content of the subclasses partials by:
 
+```ruby
     = render partial: 'admin/products/form', locals: { resource: resource }
+```
 
 And add logic to your parent class partial. For example: 
 
+```ruby
     = para_form_for(resource) do |form|  
       = form.fieldset do
         = form.input :name
@@ -37,3 +44,4 @@ And add logic to your parent class partial. For example:
         - else
           = form.input :variants, :as => :nested_many
       = form.actions
+```
