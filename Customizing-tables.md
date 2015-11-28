@@ -32,6 +32,47 @@ You can disable ordering on an orderable model (yes ...) with the `:orderable` o
 = resources_table(model: model, component: component, orderable: false) do |table|
 ```
 
+## Customizing automatic cell data output
+
+You can change the behavior of the `table.data_for` helper that generates you cell data.
+
+The first method is to simply override output data with a custom one, allowing you to insert any random data :
+
+```haml
+# Before
+= table.data_for(resource, :name)
+
+# After
+= table.data_for(resource.full_name)
+```
+
+The second one, is to force the field to use a specific field type, which will change its output :
+
+```haml
+= table.data_for(resource, :created_at, :date)
+```
+
+### The enum type
+
+One specific example is the `enum` one, which allows you to translate enum values of your model's attributes.  
+
+```haml
+# With resource being an `Order` model
+= table.data_for(resource, :state, :enum)
+```
+
+Then in your translations use the following translation key (`activerecord.enums.<model_i18n_key>.<field_name>.<field_value>`) :
+
+```yaml
+activerecord:
+  enums:
+    order:
+      state:
+        payment: "Payment pending"
+        ready: "Ready to be shipped"
+        shipped: "Shipped"
+```
+
 ## Sorting columns
 
 All the fields of the table that are columns in the model's table, i.e. which are attributes and not just dynamic methods, are automatically sortable in the table.
