@@ -4,6 +4,24 @@ You can generate the table partials to edit shown fields or the whole table view
 rails g para:table <your_model_name>
 ```
 
+The table is built with helpers to simplify the markup. You can either configure the table with the existing helpers or replace it by a plain HTML table.
+
+## Customizing table rows actions
+
+In the generated output, use the `:actions` option of the `resources_table` helper.
+
+Whitelist actions (:edit, :delete) :
+
+```haml
+= resources_table(model: model, component: component, actions: [:edit]) do |table|
+```
+
+Or disable all actions :
+
+```haml
+= resources_table(model: model, component: component, actions: false) do |table|
+```
+
 ## Sorting columns
 
 All the fields of the table that are columns in the model's table, i.e. which are attributes and not just dynamic methods, are automatically sortable in the table.
