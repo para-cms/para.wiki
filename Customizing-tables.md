@@ -12,13 +12,13 @@ In the generated output, use the `:actions` option of the `resources_table` help
 
 Whitelist actions (:edit, :delete) :
 
-```haml
+```ruby
 = resources_table(model: model, component: component, actions: [:edit]) do |table|
 ```
 
 Or disable all actions :
 
-```haml
+```ruby
 = resources_table(model: model, component: component, actions: false) do |table|
 ```
 
@@ -28,7 +28,7 @@ Please refer to the [Ordering models](https://github.com/para-cms/para/wiki/Orde
 
 You can disable ordering on an orderable model (yes ...) with the `:orderable` option of the `resources_table` helper :
 
-```haml
+```ruby
 = resources_table(model: model, component: component, orderable: false) do |table|
 ```
 
@@ -38,7 +38,7 @@ You can change the behavior of the `table.data_for` helper that generates you ce
 
 The first method is to simply override output data with a custom one, allowing you to insert any random data :
 
-```haml
+```ruby
 # Before
 = table.data_for(resource, :name)
 
@@ -48,7 +48,7 @@ The first method is to simply override output data with a custom one, allowing y
 
 The second one, is to force the field to use a specific field type, which will change its output :
 
-```haml
+```ruby
 = table.data_for(resource, :created_at, :date)
 ```
 
@@ -56,7 +56,7 @@ The second one, is to force the field to use a specific field type, which will c
 
 One specific example is the `enum` one, which allows you to translate enum values of your model's attributes.  
 
-```haml
+```ruby
 # With resource being an `Order` model
 = table.data_for(resource, :state, :enum)
 ```
