@@ -15,6 +15,7 @@
 * [Customizing forms](https://github.com/para-cms/para/wiki/Customizing-Forms)
 * [Nested forms](https://github.com/para-cms/para/wiki/Nested-forms)
 * [Adding custom Javascript](https://github.com/para-cms/para/wiki/Adding-JS)
+* [Model attributes field types](https://github.com/para-cms/para/wiki/Model-attributes-field-types)
 
 ## Misc features
 
