@@ -22,6 +22,16 @@ Or disable all actions :
 = resources_table(model: model, component: component, actions: false) do |table|
 ```
 
+## Making the rows orderable
+
+Please refer to the [Ordering models](https://github.com/para-cms/para/wiki/Ordering-models) page to implement orderable behavior on your model, and the table will automatically be orderable.
+
+You can disable ordering on an orderable model (yes ...) with the `:orderable` option of the `resources_table` helper :
+
+```haml
+= resources_table(model: model, component: component, orderable: false) do |table|
+```
+
 ## Sorting columns
 
 All the fields of the table that are columns in the model's table, i.e. which are attributes and not just dynamic methods, are automatically sortable in the table.
