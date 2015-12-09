@@ -11,3 +11,5 @@ with :
 ```bash
 rails g para:nested_fields <your_model_name>
 ```
+
+You can pass `--container` or `-c` option to generate the container partial **used for nested many relations**
