@@ -38,10 +38,17 @@ And add logic to your parent class partial. For example:
 ```ruby
 = para_form_for(resource) do |form|  
   = form.fieldset do
+    = form.hidden_field :type, value: params[:type] || resource.type
     = form.input :name
     - if resource.is_a? SingleVariantProduct
       = form.input :variant, as: :nested_one
     - else
       = form.input :variants, :as => :nested_many
   = form.actions
+```
+
+**Don't forget to add this line to the form**
+
+```ruby
+= form.hidden_field :type, value: params[:type] || resource.type
 ```
