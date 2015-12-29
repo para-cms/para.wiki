@@ -16,10 +16,10 @@ Inside your `config/components.rb` :
 ```ruby
 # We declare the export here : User model and CSV format
 component :users, :crud, model_type: 'User',
-                         export: [{ model: 'User', formats: [:csv] }]
+                         export: [{ formats: [:csv] }]
 ```
 
-In our users component main page, we'l get a button to export to CSV
+In our users component main page, we'll get a button to export to CSV
 
 ### 2. Create and configure the exporter
 
