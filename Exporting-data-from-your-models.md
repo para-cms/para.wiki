@@ -38,6 +38,9 @@ Then configure the exporter at `app/exporters/csv/users_exporter.rb` :
 ```ruby
 module Csv
   class UsersExporter < Para::Exporter::Csv
+    # Set model to export here
+    exports 'User'
+
     # Define the export file name, here it'll be : "users-export.csv"
     def name
       'users-export'
@@ -60,6 +63,8 @@ If you need more flexibility for your export, you'll need to inherit from `Para:
 ```ruby
 module Csv
   class UsersExporter < Para::Exporter::Base
+    exports 'User'
+
     def name
       'users-export'
     end
@@ -93,6 +98,8 @@ You'll then configure the file in `app/exporters/json/users_exporter.rb` :
 ```ruby
 module Csv
   class UsersExporter < Para::Exporter::Base
+    exports 'User'
+
     def name
       'users'
     end
