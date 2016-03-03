@@ -1,3 +1,11 @@
+In this page you can find :
+
+* [Customizing table rows actions](#customizing-table-rows-actions)
+* [Making the rows orderable](#making-the-rows-orderable)
+* [Customizing automatic cell data output](#customizing-automatic-cell-data-output)
+* [Sorting columns](#sorting-columns)
+* [Customize search and / or add filters](#customize-search-and--or-add-filters)
+
 You can generate the table partials to edit shown fields or the whole table view with the following generator :
 
 ```bash
@@ -100,3 +108,15 @@ This can be achived easily with the following `:sort` option configuration :
 ```
 
 > *Note* : all what you pass to the `:sort` option in the `header_for` method is passed to the `sort_link` helper, if you want to pass multiple arguments to the Ransack's `sort_link` helper, just pass the `:sort` option an array with the different arguments.
+
+## Customize search and / or add filters
+
+Para includes Ransack by default for easy search and filtering generation.
+
+To customize the search, you need to generate the filters partial for your resource with :
+
+```bash
+rails g para:filters <your_model_name>
+```
+
+A partial containing the search form will be create, where you'll be able to add fields and customize your search form. Note that except for Ransack, no specific tool is provided, but using Ransack will allow you not to have to touch the controller code.
