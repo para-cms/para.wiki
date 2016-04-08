@@ -21,9 +21,9 @@ It is used by default in all generated forms, but you can add multiple fieldsets
   = form.actions
 ```
 
-## Adding tabs
+## Tabs
 
-Para's form helper comes with a builtin tabs helper that allows you to build a simple tabbed navigation in your form.  
+Para's form builder comes with a builtin tabs helper that allows you to build a simple tabbed navigation in your form.  
 
 In the following example, we'll imagine an `Order` model's form with tabs allowing to separate the different components of the order :
 
