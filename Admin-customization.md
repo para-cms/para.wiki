@@ -23,3 +23,7 @@ To add scripts loaded in the main `admin.js` file, create a file at `app/assets/
 ### Stylesheets
 
 To add stylesheets loaded in the main `admin.css` file, create a file at `app/assets/stylesheets/admin/app.(css|scss|sass)` and put your styles inside.
+
+### Forcing production compilation of your file
+
+If the file you created isn't take into account when compiling your assets in staging / production, you can update your assets version in `config/initializers/assets.rb` to force the complete recompilation of your assets.
