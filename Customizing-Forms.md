@@ -4,6 +4,23 @@ You can generate the form partials to edit shown fields or the whole form with t
 rails g para:form <your_model_name>
 ```
 
+## Fieldsets
+
+If you need to separate your form in multiple field sets, you can use Para's `#fieldset` form helper.
+
+It is used by default in all generated forms, but you can add multiple fieldsets, and give them a title with the `:title` option.
+
+```ruby
+= para_form_for(resource) do |form|
+  = form.fieldset title: 'Informations' do
+    = form.input :name
+  
+  = form.fielset title: 'Price' do
+    = form.input :price
+
+  = form.actions
+```
+
 ## Adding tabs
 
 Para's form helper comes with a builtin tabs helper that allows you to build a simple tabbed navigation in your form.  
