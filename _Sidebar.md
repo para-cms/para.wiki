@@ -21,6 +21,7 @@
 
 * [Ordering models](https://github.com/para-cms/para/wiki/Ordering-models)
 * [Use models with `acts_as_tree`](https://github.com/para-cms/para/wiki/Use-models-with-%60acts_as_tree%60)
+* [Pages and sections](https://github.com/para-cms/para/wiki/Pages-and-sections)
 * [Global app settings](https://github.com/para-cms/para/wiki/Global-app-settings)
 * [Adding exports](https://github.com/para-cms/para/wiki/Exporting-data-from-your-models)
 * [Handle Single Table Inheritance](https://github.com/para-cms/para/wiki/Handle-Single-Table-Inheritance)
