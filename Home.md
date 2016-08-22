@@ -25,6 +25,10 @@ You'll often need to customize your tables and forms behavior, here are some doc
 * [Nested forms](https://github.com/para-cms/para/wiki/Nested-forms)
 * [Adding custom Javascript](https://github.com/para-cms/para/wiki/Adding-JS)
 
+## General features
+
+* [Allow admins to import XLS and CSV files](https://github.com/para-cms/para/wiki/Allowing-admins-to-import-data-from-Excel-and-CSV-files)
+
 ## Misc features
 
 * [Ordering models](https://github.com/para-cms/para/wiki/Ordering-models)
