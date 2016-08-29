@@ -13,3 +13,46 @@ If you need to create a special component, from scratch or inheriting from exist
 
 ## Custom components
 
+### Extending the `:crud` component
+
+If you only need to add functionnality to a specific `:crud` component, you can override the controller used by your component to access your data.
+
+Most of the time, you'll want that controller to keep existing code and add some features to it.
+
+This can be acomplished by creating a controller inheriting from the `Para::Admin::CrudResourcesController`, adding missing routes and forcing it to be used by your component in your `config/components.rb` file.
+
+**Example** : 
+
+```
+# app/controllers/admin/widgets_controller.rb
+module Admin
+  class WidgetsController < Para::Admin::CrudResourcesController
+    # Override an existing action
+    def index
+      super
+      @resources = @resources.where(trashed: false)
+    end
+
+    # Custom action
+    def activate
+      resource.activate!
+    end
+  end
+end
+```
+
+```
+# config/routes.rb
+namespace :admin do
+  crud_component controller: 'widgets' do
+    member do
+      post :activate
+    end
+  end
+end
+```
+
+```
+# config/components.rb
+component :widgets, :crud, controller: 'widgets'
+```
