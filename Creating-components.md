@@ -23,7 +23,7 @@ This can be acomplished by creating a controller inheriting from the `Para::Admi
 
 **Example** : 
 
-```
+```ruby
 # app/controllers/admin/widgets_controller.rb
 module Admin
   class WidgetsController < Para::Admin::CrudResourcesController
@@ -41,7 +41,7 @@ module Admin
 end
 ```
 
-```
+```ruby
 # config/routes.rb
 namespace :admin do
   crud_component controller: 'widgets' do
@@ -52,7 +52,7 @@ namespace :admin do
 end
 ```
 
-```
+```ruby
 # config/components.rb
 component :widgets, :crud, controller: 'widgets'
 ```
