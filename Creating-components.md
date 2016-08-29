@@ -1,49 +1,15 @@
-**WIP** ...
+Para comes without general purpose components to create simple forms and CRUDs, and allows to create your own components.
 
-Para works with components. To generate one, use the following command
+## Basic components
 
-```bash
-rails g para:component ComponentName
-```
+These are the basic components :
 
-## Resources components generation
+- The `:crud` component, which allows to display a simple table / form CRUD structure for a given model. Useful for most of the user-facing models of your app.
+- The `:singleton_resource` components, which creates a simple form for a single instance of a given model. Useful for configuration interfaces and other models which may be easily edited as a single form instead of having a single instance in a table and using a `:crud` component.
 
-Once you created a component, run this generator should you need to associate
-that component with a resource
+Most of the time, a combination of those two components, with the other [customization capacities of Para](https://github.com/para-cms/para/wiki#customization) will be enough to cover your needs.
 
-```bash
-rails g para:resource ResourceName ComponentName title:string description:text
-```
+If you need to create a special component, from scratch or inheriting from existing components functionality, you can build your own components, as described below.
 
-In the generated resource controller, the resource name is already assigned.
-It automatically uses CanCan under the hood to load and authorize the resource.
-You can pass the same parameters to the macro as the
-`load_and_authorize_resource` CanCan macro.
+## Custom components
 
-Here is the default behavior, the options hash being the default one and not
-written directly in the generated controller.
-
-```ruby
-class YourResourcesController < Para::Admin::ResourcesController
-  resource :your_resource, through: :component, class: 'YourResource',
-                           parent: false
-end
-```
-
-Components and resources work out of the box with CRUD. If you need to overide
-the show page, here is how
-
-```bash
-rails g para:table ResourceName
-```
-
-And in case you want to change the way the form works, this generator can be helpful
-
-```bash
-rails g para:form ResourceName
-```
-
-## You may also read 
-
-* [Components configuration](https://github.com/para-cms/para/wiki/Components-configuration)
-* [Accessing components](https://github.com/para-cms/para/wiki/Accessing-components-in-the-frontend)
