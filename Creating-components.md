@@ -21,44 +21,4 @@ Most of the time, you'll want that controller to keep existing code and add some
 
 This can be acomplished by creating a controller inheriting from the `Para::Admin::CrudResourcesController`, adding missing routes and forcing it to be used by your component in your `config/components.rb` file.
 
-**Example** : 
-
-First, we create the target controller where we'll put out features in :
-
-```ruby
-# app/controllers/admin/widgets_controller.rb
-module Admin
-  class WidgetsController < Para::Admin::CrudResourcesController
-    # Override an existing action
-    def index
-      super
-      @resources = @resources.where(trashed: false)
-    end
-
-    # Custom action
-    def activate
-      resource.activate!
-    end
-  end
-end
-```
-
-We then add an endpoint in our routes that'll allow accessing that controller :
-
-```ruby
-# config/routes.rb
-namespace :admin do
-  crud_component controller: 'widgets' do
-    member do
-      post :activate
-    end
-  end
-end
-```
-
-Finally, we configure our component to tell it to use that controller to manage its resources :
-
-```ruby
-# config/components.rb
-component :widgets, :crud, controller: 'widgets'
-```
+You can find examples here : [Overriding and adding actions to components](https://github.com/para-cms/para/wiki/Overriding-and-adding-actions-to-components)
