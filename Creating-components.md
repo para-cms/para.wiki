@@ -11,7 +11,7 @@ Most of the time, a combination of those two components, with the other [customi
 
 If you need to create a special component, from scratch or inheriting from existing components functionality, you can build your own components, as described below.
 
-## Custom components
+## Customizing basic components
 
 ### Extending the `:crud` component
 
