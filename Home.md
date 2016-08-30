@@ -15,6 +15,7 @@ Components are the base of Para's architecture, read the following docs to know 
 * [Creating components](https://github.com/para-cms/para/wiki/Creating-components)
 * [Components configuration](https://github.com/para-cms/para/wiki/Components-configuration)
 * [Accessing components](https://github.com/para-cms/para/wiki/Accessing-components-in-the-frontend)
+* [Overriding and adding actions to components](https://github.com/para-cms/para/wiki/Overriding-and-adding-actions-to-components)
 
 ## Customization
 
