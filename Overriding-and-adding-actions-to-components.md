@@ -8,7 +8,14 @@ You'll find the following examples here to walk you through the steps to overrid
 ## 1. Overriding which resources are shown in the index table
 
 In this example, we want to remove trashed widgets from the widgets index table in our admin component.  
+
 First, we create the target controller :
+
+```bash
+rails generate controller admin/widgets
+```
+
+And edit it to inherit from the default `:crud` resources controller and add our custom code to it :
 
 ```ruby
 # app/controllers/admin/widgets_controller.rb
@@ -41,6 +48,12 @@ component :widgets, :crud, controller: 'widgets'
 ## 2. Adding an action to the controller
 
 Here, we want to create a controller action that will allow us to send an e-mail to tell the customer that his order is shipped.
+
+```bash
+rails generate controller admin/orders
+```
+
+Inherit from the right controller and add our action :
 
 ```ruby
 # app/controllers/admin/orders_controller.rb
