@@ -22,3 +22,9 @@ Most of the time, you'll want that controller to keep existing code and add some
 This can be acomplished by creating a controller inheriting from the `Para::Admin::CrudResourcesController`, adding missing routes and forcing it to be used by your component in your `config/components.rb` file.
 
 You can find examples here : [Overriding and adding actions to components](https://github.com/para-cms/para/wiki/Overriding-and-adding-actions-to-components)
+
+### Extending the `:singleton_resource` component
+
+This works exactly the same as extending the `:crud` component as described above.  
+The only difference is that you'll use a different parent class for your controller (`Para::Admin::SingletonResourcesController`) and a different helper in your routes (`singleton_resource_component`).
+
