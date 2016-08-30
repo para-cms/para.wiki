@@ -23,6 +23,8 @@ This can be acomplished by creating a controller inheriting from the `Para::Admi
 
 **Example** : 
 
+First, we create the target controller where we'll put out features in :
+
 ```ruby
 # app/controllers/admin/widgets_controller.rb
 module Admin
@@ -41,6 +43,8 @@ module Admin
 end
 ```
 
+We then add an endpoint in our routes that'll allow accessing that controller :
+
 ```ruby
 # config/routes.rb
 namespace :admin do
@@ -51,6 +55,8 @@ namespace :admin do
   end
 end
 ```
+
+Finally, we configure our component to tell it to use that controller to manage its resources :
 
 ```ruby
 # config/components.rb
