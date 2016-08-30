@@ -75,7 +75,7 @@ component :orders :crud, controller: 'orders'
 
 Finally, you can use the action in your views, in the form for instance :
 
-```
+```ruby
 # app/views/admin/orders/_form.html.haml
 = form.input :shipment do
   = link_to 'Send shipping e-mail', @component.relation_path(form.object, action: :send_shipping_email)
