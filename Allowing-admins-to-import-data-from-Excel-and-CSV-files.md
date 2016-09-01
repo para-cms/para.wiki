@@ -6,6 +6,7 @@ The only thing that you need to write, is the logic to import a single row, the 
 2. Configure your component
 3. Write the importing logic
 4. Error handling
+5. Managing multiple importers for a given component
 
 For the demonstration, we'll suppose that we want to allow importing a users XLS file in our system.
 
@@ -57,3 +58,26 @@ end
 When you create each row, you can use the *bang* version of ActiveRecord::Base saving methods (`save!`, `create!`, `first_or_create!`) to let errors raise and the importer handle the rest.
 
 The importer will be able to complete even when there are errors, and errors will be displayed in the flash message on page reloading.
+
+
+## 5. Managing multiple importers for a given component
+
+You can add several importers to the same component. This will let you handle multiple data sources differently, without having to handle the different cases in a single importer.
+
+Since the `:importers` component option is an array, just add the other importers to that array, like :
+
+```ruby
+component :users, :crud, importers: ['UsersImporter', 'GuestsImporter']
+```
+
+This will transform the import button to be a dropdown.  
+Each link in the dropdown will have the name of the importer.
+You can edit this name with active model translations. Here, we would add the following keys :
+
+```yaml
+en:
+  activemodel:
+    models:
+      users_importer: "Users"
+      guests_importer: "Guests list"
+```
