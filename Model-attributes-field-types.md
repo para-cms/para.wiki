@@ -1,4 +1,4 @@
-With its default components, `:crud` and `:singleton_resource`, Para automatically generates for you tables and forms.
+With its default components, `:crud` and `:form`, Para automatically generates for you tables and forms.
 
 This works by parsing your models table, relations, and configuration, to understand what are the fields that you may want to appear.
 
