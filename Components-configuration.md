@@ -31,7 +31,7 @@ When you have multiple components, each time the parser is re-run (at the start 
 
 ```ruby
 section :main_menu do
-  component :configuration, :singleton_resource, model_type: 'Configuration'
+  component :configuration, :form, model_type: 'Configuration'
   component :pages, :crud, model_type: 'Page'
 end
 ```
