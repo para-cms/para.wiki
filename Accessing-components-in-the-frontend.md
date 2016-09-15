@@ -6,7 +6,7 @@ Say you defined the following `config/components.rb` (for more informations on t
 
 ```ruby
 section :main_menu do
-  component :configuration, :singleton_resource, model_type: 'Configuration'
+  component :configuration, :form, model_type: 'Configuration'
   component :informations, :crud, model_type: 'Page', namespaced: true
 end
 ```
