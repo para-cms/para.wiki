@@ -52,7 +52,7 @@ You'll create a controller inheriting from `Para::Admin::JobsController`, start 
 module Admin
   class UsersExporterController < Para::Admin::JobsController
     def run
-      job = UsersExportJob.perform_async
+      job = UsersExportJob.perform_later
       track_job(job)
     end
   end
