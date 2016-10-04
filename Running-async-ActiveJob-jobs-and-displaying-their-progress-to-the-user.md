@@ -82,9 +82,21 @@ Then add a remote link to your app, using the `track-job` javascript plugin :
 
 Now when you click this link, the job is started and the user informed of the progress.
 
+### Writing and translating modal texts
+
+Every text content in the modal boxes needs to be translated with the following keys : 
+
+* The modal title : `activemodel.models.<job_key>(.one|.other)`, for our users exporter : `activemodel.models.users_exporter`
+* The progress, success and failure texts with : `para.jobs.<job_key>.[progressing|success|error]`, which would result, for our users exporter in the following 3 keys : `para.jobs.users_exporter.progressing`, `para.jobs.users_exporter.success` and `para.jobs.users_exporter.error`
+
+If you are using the errors handling mechanism, you'll also need to translate the following two keys : 
+
+* `para.jobs.users_exporter.success_with_errors`
+* `para.jobs.users_exporter.other_errors`
+
 ### Overriding the views
 
 Now you file has been generated, but there's nowhere for the user to retrieve it easily since he just gets a message telling him that the job has completed successfully.
 
-
+You can override the default views 
 
