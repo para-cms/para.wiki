@@ -1,6 +1,8 @@
-Para's CRUD component allows you to import Excel or CSV files into your system.
+Para components allow you to import Excel or CSV files into your system.
 
 The only thing that you need to write, is the logic to import a single row, the rest (the file input, the controller action, the file parsing and iteration) is handled by Para.
+
+The following steps allow you to make a complete importer feature in a CRUD component. If you're in a `Form` or custom component, you'll need an extra step to create the link to your importer, which is described at the bottom of this tutorial.
 
 1. Generate the importer structure
 2. Configure your component
@@ -80,4 +82,21 @@ en:
     models:
       users_importer: "Users"
       guests_importer: "Guests list"
+```
+
+## Linking to the importer from your component
+
+CRUD components automatically show importers for a given component available as a button or a dropdown in the main table view of the component. For other cases, where you want to create a link to access the import form, you'll need to add the link manually to your views.
+
+The URL to access the desired import form can be accessed through the `component#path` method, like the following : 
+`component.path(namespace: :import, action: :new, importer: 'YourImporterClassName')`.
+
+Since importers are run in background and to allow the UI to work as needed, you'll need to add some specific attributes to your link to allow [Para's async job tracker interface](https://github.com/para-cms/para/wiki/Running-async-ActiveJob-jobs-and-displaying-its-progress-to-the-user) to work : the `[data-remote]` and `[data-job-tracker-button]` attributes.
+
+For a basic link with an upload icon and a button appearance, the could would look like :
+
+```ruby
+= link_to @component.path(namespace: :import, action: :new, importer: 'UsersImporter'), class: 'btn btn-lg btn-primary', remote: true, data: { :'job-tracker-button' => true } do
+  = fa_icon 'upload'
+  Import data
 ```
