@@ -18,9 +18,10 @@
 * [Adding custom Javascript](https://github.com/para-cms/para/wiki/Adding-JS)
 * [Model attributes field types](https://github.com/para-cms/para/wiki/Model-attributes-field-types)
 
-## General features
+## Imports & Exports
 
 * [Allow admins to import XLS and CSV files](https://github.com/para-cms/para/wiki/Allowing-admins-to-import-data-from-Excel-and-CSV-files)
+* [Allow admins to export CSV and other files](https://github.com/para-cms/para/wiki/Exporting-data-from-your-models)
 
 ## Misc features
 
@@ -28,7 +29,6 @@
 * [Use models with `acts_as_tree`](https://github.com/para-cms/para/wiki/Use-models-with-%60acts_as_tree%60)
 * [Pages and sections](https://github.com/para-cms/para/wiki/Pages-and-sections)
 * [Global app settings](https://github.com/para-cms/para/wiki/Global-app-settings)
-* [Adding exports](https://github.com/para-cms/para/wiki/Exporting-data-from-your-models)
 * [Handle Single Table Inheritance](https://github.com/para-cms/para/wiki/Handle-Single-Table-Inheritance)
 * [Admin customization](https://github.com/para-cms/para/wiki/Admin-customization)
 * [Async jobs running and monitoring](https://github.com/para-cms/para/wiki/Running-async-ActiveJob-jobs-and-displaying-its-progress-to-the-user)
