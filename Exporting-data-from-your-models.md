@@ -14,9 +14,8 @@ For the demonstration, we'll create an export of the users in CSV format.
 Inside your `config/components.rb` :
 
 ```ruby
-# We declare the export here : User model and CSV format
 component :users, :crud, model_type: 'User',
-                         export: [{ formats: [:csv] }]
+                         export: ['UsersExporter']
 ```
 
 In our users component main page, we'll get a button to export to CSV
@@ -29,63 +28,35 @@ Generate the exporter from the command line :
 rails generate para:exporter user csv
 ```
 
-An exporter file will be created at : `app/exporters/csv/users_exporter.rb`
+An exporter file will be created at : `app/exporters/users_exporter.rb`
 
 > **Note** : If this is your first exporter, since the `app/exporters` folder has just been created, you'll need to reboot your rails server for the `exporters` folder to be added to your autoload paths.
 
 Then configure the exporter at `app/exporters/csv/users_exporter.rb` :
 
 ```ruby
-module Csv
-  class UsersExporter < Para::Exporter::Csv
-    # Set model to export here
-    exports 'User'
+class UsersExporter < Para::Exporter::Csv
+  # Define the export file name, here it'll be : "users-export.csv"
+  def name
+    'users-export'
+  end
 
-    # Define the export file name, here it'll be : "users-export.csv"
-    def name
-      'users-export'
-    end
-
-    private
+  private
     
-    # Define which fields to export in your CSV
-    def fields
-      [:id, :name, :email, :created_at]
-    end
+  # Define which fields to export in your CSV
+  def fields
+    [:id, :name, :email, :created_at]
   end
 end
 ```
 
 Note that the exporter automatically inherits from the `Para::Exporter::Csv` parent class. This allows to easily create Excel-compatible CSVs defining only the file name and the fields to export.
 
-If you need more flexibility for your export, you'll need to inherit from `Para::Exporter::Base`, define the `#render` and `#extension` methods.
-
-```ruby
-module Csv
-  class UsersExporter < Para::Exporter::Base
-    exports 'User'
-
-    def name
-      'users-export'
-    end
-
-    def extension
-      'csv'
-    end
-
-    # Add your custom CSV exporting logic here
-    def render
-      CSV.generate do |csv|
-        # ...
-      end
-    end
-  end
-end
-```
+If you need more flexibility for your export, commented methods are provided in the generate Exporter file that you can use to have complete control over the CSV generation.
 
 ## Exporting to other formats
 
-To export to other formats, you can use the same generator, with the desired format.
+To export to other formats, you can use the same generator, with the desired format (JSON, XLS or other).
 
 For example, if you want to export your users in JSON format :
 
@@ -93,29 +64,21 @@ For example, if you want to export your users in JSON format :
 rails generate para:exporter user json
 ``` 
 
-You'll then configure the file in `app/exporters/json/users_exporter.rb` : 
+You'll then configure the file in `app/exporters/users_exporter.rb` : 
 
 ```ruby
-module Csv
-  class UsersExporter < Para::Exporter::Base
-    exports 'User'
+class UsersExporter < Para::Exporter::Base
+  def name
+    'users'
+  end
 
-    def name
-      'users'
-    end
+  def extension
+    '.json'
+  end
     
-    def mime_type
-      'application/json'
-    end
-
-    def extension
-      'json'
-    end
-    
-    # Define your custom JSON exporting logic here
-    def render
-      resources.as_json(only: [:id, :name, :email, :created_at]).to_json
-    end
+  # Define your custom JSON exporting logic here
+  def generate
+    resources.as_json(only: [:id, :name, :email, :created_at]).to_json
   end
 end
 ```
