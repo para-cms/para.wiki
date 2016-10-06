@@ -1,6 +1,4 @@
-Para gives the ability to easily create exports from your Crud components.
-
-This involves a few steps and allows for maximum flexibility on how you process your data :
+Para allows you to implement exporters in your admin panel.
 
 1. Configure which component you want to allow exporting from
 2. Create and configure the exporter
@@ -15,7 +13,7 @@ Inside your `config/components.rb` :
 
 ```ruby
 component :users, :crud, model_type: 'User',
-                         export: ['UsersExporter']
+                         exporters: ['UsersExporter']
 ```
 
 In our users component main page, we'll get a button to export to CSV
