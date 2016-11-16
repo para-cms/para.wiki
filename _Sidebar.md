@@ -32,3 +32,4 @@
 * [Handle Single Table Inheritance](https://github.com/para-cms/para/wiki/Handle-Single-Table-Inheritance)
 * [Admin customization](https://github.com/para-cms/para/wiki/Admin-customization)
 * [Async jobs running and monitoring](https://github.com/para-cms/para/wiki/Running-async-ActiveJob-jobs-and-displaying-its-progress-to-the-user)
+* [Creating plugins / gems to extend Para](https://github.com/para-cms/para/wiki/Creating-plugins---gems-to-extend-Para)
