@@ -45,12 +45,17 @@ Now, create a simple CRUD component to manage your pages :
 ```ruby
 # in config/components.rb
 # ...
-component :pages, :crud, model_type: 'Page'
+component :pages, :crud
 # ...
 ```
 
-When creating or editing a page, you'll see a dropdown for the nested `page_sections` field displaying each section type.
-You can create any number of sections in the page.
+Now you need to generate the form for your `Page` model, and add the sections that you want to make available : 
+
+```ruby
+= form.input :sections, as: :nested_many, subclasses: [PageSection::Text, PageSection::Image]
+```
+
+Now you can add as many sections from the form as you need to create your page.
 
 ## Front
 
