@@ -59,7 +59,7 @@ Now you can add as many sections from the form as you need to create your page.
 
 To customize the fields for your sections, juste generate their `_fields` partial with the following command :
 
-```ruby
+```bash
 rails g para:nested_fields page_section/text
 rails g para:nested_fields page_section/image
 ```
