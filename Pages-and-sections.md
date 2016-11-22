@@ -57,6 +57,13 @@ Now you need to generate the form for your `Page` model, and add the sections th
 
 Now you can add as many sections from the form as you need to create your page.
 
+To customize the fields for your sections, juste generate their `_fields` partial with the following command :
+
+```ruby
+rails g para:nested_fields page_section/text
+rails g para:nested_fields page_section/image
+```
+
 ## Front
 
 The frontend part is completely up to you, but plays really well with a simple collection rendering approach.
