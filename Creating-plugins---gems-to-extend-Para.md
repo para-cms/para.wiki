@@ -29,5 +29,5 @@ module Para
 end
 ```
 
-> **Note** : Do not forget to load the routes into you gem by autoloading or requiring the file at the top of your gem's namespace.
+> **Note** : Do not forget to load the routes into your gem by autoloading or requiring the file at the top of your gem's namespace.
 
