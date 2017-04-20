@@ -2,6 +2,7 @@ You can add breadcrumbs in your app easily with the para breadcrumbs API.
 
 1. [Build breadcrumbs](#1-build-breadcrumbs)
 2. [Display breadcrumbs in your app](#2-display-breadcrumbs-in-your-app)
+3. [Override breadcrumbs view](#3-override-breadcrumbs-view)
 
 ## 1. Build breadcrumbs
 
@@ -52,3 +53,7 @@ In your layout (or anywhere you'll like to add them), just call the `render_brea
 ```ruby
 = render_breadcrumbs
 ```
+
+## 3. Override breadcrumbs view
+
+Just copy the view from the [repo here](https://github.com/para-cms/para/blob/redesign/app/views/shared/_breadcrumbs.html.haml) to `app/views/shared/_breadcrumbs.html.haml` and override as needed.
