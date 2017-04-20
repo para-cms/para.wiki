@@ -37,6 +37,7 @@ You'll often need to customize your tables and forms behavior, here are some doc
 * [Ordering models](https://github.com/para-cms/para/wiki/Ordering-models)
 * [Use models with `acts_as_tree`](https://github.com/para-cms/para/wiki/Use-models-with-%60acts_as_tree%60)
 * [Pages and sections](https://github.com/para-cms/para/wiki/Pages-and-sections)
+* [Managing front app's breadcrumbs](https://github.com/para-cms/para/wiki/Managin-app-breadcrumbs-with-Para's-breadcrumbs-system)
 * [Global app settings](https://github.com/para-cms/para/wiki/Global-app-settings)
 * [Handle Single Table Inheritance](https://github.com/para-cms/para/wiki/Handle-Single-Table-Inheritance)
 * [Admin customization](https://github.com/para-cms/para/wiki/Admin-customization)
