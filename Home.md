@@ -41,6 +41,6 @@ You'll often need to customize your tables and forms behavior, here are some doc
 * [Global app settings](https://github.com/para-cms/para/wiki/Global-app-settings)
 * [Handle Single Table Inheritance](https://github.com/para-cms/para/wiki/Handle-Single-Table-Inheritance)
 * [Admin customization](https://github.com/para-cms/para/wiki/Admin-customization)
-* [Async jobs running and monitoring](https://github.com/para-cms/para/wiki/Running-async-ActiveJob-jobs-and-displaying-its-progress-to-the-user)
+* [Async jobs running and monitoring](https://github.com/para-cms/para/wiki/Running-async-ActiveJob-jobs-and-displaying-their-progress-to-the-user)
 * [Creating plugins / gems to extend Para](https://github.com/para-cms/para/wiki/Creating-plugins---gems-to-extend-Para)
 * [Questions / Errors](https://github.com/para-cms/para/wiki/Questions---Errors)
