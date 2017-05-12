@@ -88,7 +88,7 @@ CRUD components automatically show exporters for a given component available as 
 The URL to access the desired export form can be accessed through the `component#path` method, like the following : 
 `component.path(namespace: :exports, exporter: 'YourExporterClassName')`.
 
-Since exporters are run in background and to allow the UI to work as needed, you'll need to add some specific attributes to your link to allow [Para's async job tracker interface](https://github.com/para-cms/para/wiki/Running-async-ActiveJob-jobs-and-displaying-its-progress-to-the-user) to work : the `[data-remote]` and `[data-job-tracker-button]` attributes.
+Since exporters are run in background and to allow the UI to work as needed, you'll need to add some specific attributes to your link to allow [Para's async job tracker interface](https://github.com/para-cms/para/wiki/Running-async-ActiveJob-jobs-and-displaying-their-progress-to-the-user) to work : the `[data-remote]` and `[data-job-tracker-button]` attributes.
 
 For a basic link with an upload icon and a button appearance, the could would look like :
 
