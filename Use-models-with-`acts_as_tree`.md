@@ -7,7 +7,7 @@ class MyTreeModel < ActiveRecord::Base
   acts_as_tree
   class_attribute :max_depth
 
-  scope :ordered, -> { order(position: asc) }
+  scope :ordered, -> { order(position: :asc) }
 
   def self.max_depth
     # return an integer
