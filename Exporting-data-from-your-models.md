@@ -52,6 +52,24 @@ Note that the exporter automatically inherits from the `Para::Exporter::Csv` par
 
 If you need more flexibility for your export, commented methods are provided in the generate Exporter file that you can use to have complete control over the CSV generation.
 
+#### Configuring exporter name
+
+Exporters use are ActiveModel::Naming to easily handle translations.
+To change the exporter name, you need to create the following key in your translations :
+
+```
+activemodel.models.<your_exporter_name>
+```
+
+So for our `UsersExporter` you'd define :
+
+```yaml
+activemodel:
+  models: 
+    users_exporter: "Users export"
+```
+
+
 ## Exporting to other formats
 
 To export to other formats, you can use the same generator, with the desired format (JSON, XLS or other).
